@@ -48,3 +48,6 @@ doesn't create the full converted page those links point to, or move the
 PDF into `pdf/`. The generator is what turns a PDF's headings and nested
 bullet points into the styled HTML on each full page; hand-writing that is
 real work the script already does correctly for all 8 existing discussions.
+
+## URL
+   guiderae.github.io/RodinDiscussions/
